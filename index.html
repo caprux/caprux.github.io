@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CAPRUX — Kacau Tapi Sadar.</title>
-  <meta name="description" content="CAPRUX: Jiwa buat lo yang lagi kacau, tapi tetap sadar. Brand apparel yang jujur—gak perlu sempurna, kita bicara apa adanya.">
+  <title>CAPRUX — Logika Liar, Eksekusi Nyata.</title>
+  <meta name="description" content="CAPRUX: Realita meleset dari ekspektasi itu normal. Ubah sudut pandang, baca sistemnya, lalu bikin karya.">
   <link rel="icon" type="image/png" href="LOGO_TRANSPARAN_HITAM.png">
   <meta name="theme-color" content="#000000">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -38,6 +38,11 @@
     /* Label sektor sudah jadi judul panel, jadi tidak diulang */
     .acc section > .eyebrow, .acc .drops-header .eyebrow { display: none; }
 
+    /* Sektor terakhir selalu terbuka di Home */
+    .signal-always { border-top: 1px solid rgba(128,128,128,.35); }
+    .signal-always section { min-height: 0 !important; content-visibility: visible !important; }
+    .signal-always .reveal, .signal-always .reveal-scale, .signal-always .reveal-right { opacity: 1 !important; transform: none !important; }
+
     @media (prefers-reduced-motion: reduce) { .acc-body { transition: none; } }
   </style>
   <noscript><style>.acc-body { grid-template-rows: 1fr; visibility: visible; }</style></noscript>
@@ -47,7 +52,6 @@
 <!-- 01 · HERO (7 layer parallax) -->
 <section id="home">
   <div class="parallax-container" id="parallaxHero">
-    <!-- Pastikan file .webp ini ada di folder Anda -->
     <div class="p-layer l-1" style="background-image: url('layer 1.webp');"></div>
     <div class="p-layer l-2" style="background-image: url('layer 2.webp');"></div>
     <div class="p-layer l-3" style="background-image: url('layer 3.webp');"></div>
@@ -58,10 +62,10 @@
   </div>
 
   <div class="hero-content">
-    <p class="hero-eyebrow">// SECTOR 01 · BALEENDAH</p>
+    <p class="hero-eyebrow">// BUG IN REALITY</p>
     <img class="main-logo" src="logo_text_putih.png" alt="CAPRUX">
-    <p class="hero-sub">Lo belum jadi apa-apa. Gua juga.<br>Dan itu adalah titik awal yang paling jujur.</p>
-    <p class="hero-mantra">// kacau. sadar. berubah.</p>
+    <p class="hero-sub">Masalah itu cuma selisih antara ekspektasi lo dan data di lapangan.<br>Berhenti ngeluh. Ubah sudut pandang, lalu bangun sesuatu.</p>
+    <p class="hero-mantra">// Noise. Logic. Output.</p>
   </div>
 
   <div class="scroll-hint">
@@ -72,48 +76,45 @@
 
 <div class="marquee-strip" aria-hidden="true">
   <div class="marquee-inner">
-    <span>Kesepian lahir dari ruang hati yang kosong</span><span class="msep">✦</span>
-    <span>Ubah ngaco jadi energi positif</span><span class="msep">✦</span>
-    <span>Rangkul kekurangan lo, jangan dilawan</span><span class="msep">✦</span>
-    <span>Masalah cuma realita yang meleset dari ekspektasi</span><span class="msep">✦</span>
-    <span>Berhenti menghakimi realita, jalani aja</span><span class="msep">✦</span>
-    <span>Selama nafas masih berhembus, keadaan masih terkendali</span><span class="msep">✦</span>
-    <span>Selama masih bernyawa, segalanya masih bisa diwujudkan</span><span class="msep">✦</span>
+    <span>Kehilangan bagi lo bisa jadi anomali untung bagi penemunya</span><span class="msep">✦</span>
+    <span>Alam semesta gak pernah bikin skenario khusus buat ego lo</span><span class="msep">✦</span>
+    <span>Jutaan organisme punya bobot peran yang sama di sistem ini</span><span class="msep">✦</span>
+    <span>Ekspektasi gagal bukan kiamat, itu cuma variabel yang salah</span><span class="msep">✦</span>
+    <span>Ide liar cuma sampah sebelum diuji lewat karya</span><span class="msep">✦</span>
+    <span>Selama masih ada oksigen dan sistem saraf, eksekusi masih valid</span><span class="msep">✦</span>
   </div>
 </div>
 
 <!-- 02 · KENAPA CAPRUX (LORE) -->
 <div class="acc">
-<button type="button" class="acc-head" aria-expanded="false" aria-controls="panel-kenapa">// SECTOR 02 · LORE</button>
+<button type="button" class="acc-head" aria-expanded="false" aria-controls="panel-kenapa">// SECTOR 01 · LORE</button>
 <div class="acc-body" id="panel-kenapa"><div class="acc-inner">
 <section id="kenapa">
   <div class="about-phil-banner reveal-scale">
     <span class="phil-watermark">CAPRUX</span>
     <p class="phil-label">// THE LORE</p>
-    <p class="phil-quote">NGACO<br>TAPI<br>SADAR</p>
-    <p class="phil-sub">Perubahan selalu dimulai dari kesadaran bahwa kita masih bernyawa.</p>
+    <p class="phil-quote">BEDA SUDUT<br>BEDA<br>FAKTA</p>
+    <p class="phil-sub">Data yang sama menghasilkan kesimpulan berbeda tergantung posisi pengamat.</p>
   </div>
 
-  <p class="eyebrow reveal">// SECTOR 02 · LORE</p>
-  <h2 class="sec-title reveal">Kenapa dari <span class="title-strike">CAPRUK</span> berevolusi jadi CAPRUX?</h2>
+  <p class="eyebrow reveal">// SECTOR 01 · LORE</p>
+  <h2 class="sec-title reveal">Dari <span class="title-strike">CAPRUK</span> ke CAPRUX: omongan liar harus punya output.</h2>
   <div class="divider reveal"></div>
 
-  <p class="about-body">Sebuah kejujuran dari kita yang belum jadi siapa-siapa.</p>
-  <p class="about-body">Dalam bahasa Sunda, 'capruk' itu omongan ngaco.<br>Tapi ingat, Einstein, Elon Musk, bahkan para tokoh besar dunia...<br>awalnya sering dicap sebagai orang yang omongannya di luar nalar.</p>
-  <p class="about-body">Namun lihat mereka sekarang...<br>Semua "capruk" mereka berubah jadi kenyataan.</p>
-  <p class="about-body">Mereka sama seperti kita.<br>Sama-sama manusia.<br>Sama-sama bernafas.<br>Sama-sama bernyawa.</p>
-  <p class="about-body">Jadi, kenapa kita tidak mulai bergerak sekarang?<br>Meresapi sisi kemanusiaan kita,<br>dan melangkah menggunakan rumus CAPRUX.</p>
+  <p class="about-body">Di Sunda, <em>capruk</em> itu celetukan yang kedengarannya ngaco. Tapi hampir semua lompatan besar dimulai dari hipotesis yang awalnya ditertawakan.</p>
+  <p class="about-body">Satu barang hilang: di logika pemilik tercatat rugi; di logika penemu tercatat rezeki. Bukan semesta yang kejam—lo aja yang mengunci kamera di satu titik.</p>
+  <p class="about-body">Dunia gak muter di sekitar ego lo. Ada jutaan makhluk hidup, arus energi, dan variabel acak yang semuanya punya porsi kerja setara. Tugas lo bukan memaksa dunia patuh, tapi membaca polanya dan bikin karya yang relevan.</p>
 
   <div class="about-values">
-    <div class="val"><span class="val-n">C</span><div class="val-t"><strong>Consciousness.</strong> Sadar penuh kalau saat ini lo hadir, punya masalah, dan mungkin belum jadi apa-apa. Dan itu wajar.</div></div>
-    <div class="val"><span class="val-n">A</span><div class="val-t"><strong>Abundance.</strong> Sadari kalau kita sebenarnya sudah berkelimpahan. Bernafas hari ini adalah modal terbesar dari Tuhan.</div></div>
-    <div class="val"><span class="val-n">P</span><div class="val-t"><strong>Power.</strong> Lo udah dibekali kekuatan super: nyawa, otak, dan fisik buat memulai semuanya.</div></div>
-    <div class="val"><span class="val-n">R</span><div class="val-t"><strong>Resonance.</strong> Selalu berprasangka baik pada diri sendiri. Stop merendahkan diri lo mulai dari sekarang.</div></div>
-    <div class="val"><span class="val-n">U</span><div class="val-t"><strong>Unlimited.</strong> Semesta menyediakan cinta dan kebahagiaan yang luasnya tidak terbatas buat lo.</div></div>
-    <div class="val"><span class="val-n">X</span><div class="val-t"><strong>Xecution.</strong> Lakuin aja dulu, gerak sekarang. Soal hasil, biarkan semesta bekerja: <strong>Being the impossible with God's help.</strong></div></div>
+    <div class="val"><span class="val-n">C</span><div class="val-t"><strong>Consciousness.</strong> Audit posisi lo tanpa bias. Akui mana yang beneran rusak dan mana yang cuma keganggu gengsi.</div></div>
+    <div class="val"><span class="val-n">A</span><div class="val-t"><strong>Abundance.</strong> Sisa sumber daya lo—waktu, akses, jaringan—sering lebih besar dari yang lo kira kalau berhenti fokus ke yang hilang.</div></div>
+    <div class="val"><span class="val-n">P</span><div class="val-t"><strong>Power.</strong> Kapasitas kognitif dan fisik lo adalah hardware utama. Jangan nganggur nunggu mood sempurna.</div></div>
+    <div class="val"><span class="val-n">R</span><div class="val-t"><strong>Resonance.</strong> Kalibrasi ulang frame berpikir. Cari frekuensi masalah yang bisa lo selesaikan, bukan sekadar lo kutuk.</div></div>
+    <div class="val"><span class="val-n">U</span><div class="val-t"><strong>Unlimited.</strong> Ruang kemungkinan gak kehabisan ide; yang habis biasanya cuma keberanian buat rilis versi kasar.</div></div>
+    <div class="val"><span class="val-n">X</span><div class="val-t"><strong>Xecution.</strong> Ship dulu, evaluasi kemudian. <strong>Being the impossible with God's help.</strong></div></div>
   </div>
 
-  <p class="about-quote">"Ubahlah sudut pandang hidup pakai kacamata lo sendiri. Berhenti meminjam sudut pandang orang lain..."</p>
+  <p class="about-quote">"Kalau ekspektasi lo patah, jangan rawat serpihannya—pakai buat motong ilusi."</p>
 
   <div class="about-right reveal-right">
     <div class="about-visual">
@@ -126,13 +127,13 @@
 
 <!-- 03 · STORY OF HERO (halaman sendiri: cerita.html) -->
 <div class="acc">
-<button type="button" class="acc-head" aria-expanded="false" aria-controls="panel-cerita">// SECTOR 03 · STORY OF HERO</button>
+<button type="button" class="acc-head" aria-expanded="false" aria-controls="panel-cerita">// SECTOR 02 · STORY OF HERO</button>
 <div class="acc-body" id="panel-cerita"><div class="acc-inner">
 <section id="cerita">
-  <p class="eyebrow reveal">// SECTOR 03 · STORY OF HERO</p>
+  <p class="eyebrow reveal">// SECTOR 02 · STORY OF HERO</p>
   <h2 class="sec-title reveal">Story of Hero</h2>
   <div class="divider reveal"></div>
-  <p class="about-body reveal">Catatan perjalanan panjang dari markas CAPRUX.<br>Nikmati pelan-pelan, silakan gulir ke bawah.</p>
+  <p class="about-body reveal">Log perjalanan, kesalahan teknis, dan keputusan mentah dari markas CAPRUX.</p>
   <ul class="story-list" id="storyTeaser"></ul>
   <div class="section-cta">
     <a href="cerita.html" class="btn-ghost">Baca semua cerita →</a>
@@ -143,15 +144,15 @@
 
 <!-- 04 · PODCAST (halaman sendiri: nobody-sound.html) -->
 <div class="acc">
-<button type="button" class="acc-head" aria-expanded="false" aria-controls="panel-podcast">// SECTOR 04 · PODCAST</button>
+<button type="button" class="acc-head" aria-expanded="false" aria-controls="panel-podcast">// SECTOR 03 · PODCAST</button>
 <div class="acc-body" id="panel-podcast"><div class="acc-inner">
 <section id="podcast">
-  <p class="eyebrow reveal">// SECTOR 04 · PODCAST</p>
+  <p class="eyebrow reveal">// SECTOR 03 · PODCAST</p>
   <h2 class="ns-hero-title reveal">NOBODY <span>SOUND</span></h2>
   <div class="divider reveal" style="margin: 0 auto 40px auto;"></div>
   <p class="ns-hero-sub reveal">
-    Mereka mungkin bukan siapa-siapa di mata dunia —<br>
-    tapi membawa ilmu, cerita, dan karya yang layak didengar.
+    Tanpa nama besar, tanpa panggung mewah.<br>
+    Cuma riset, gesekan realita, dan karya yang lolos uji.
   </p>
   <a href="nobody-sound.html" class="btn-primary reveal">Buka Transmisi →</a>
 </section>
@@ -160,16 +161,16 @@
 
 <!-- 05 · PRODUK (halaman sendiri: produk.html) -->
 <div class="acc">
-<button type="button" class="acc-head" aria-expanded="false" aria-controls="panel-produk">// SECTOR 05 · ARTEFAK</button>
+<button type="button" class="acc-head" aria-expanded="false" aria-controls="panel-produk">// SECTOR 04 · ARTEFAK</button>
 <div class="acc-body" id="panel-produk"><div class="acc-inner">
 <section id="produk">
   <div class="drops-header reveal">
     <div>
-      <p class="eyebrow">// SECTOR 05 · ARTEFAK</p>
-      <h2 class="sec-title">Sebuah Pilihan yang Jujur.</h2>
+      <p class="eyebrow">// SECTOR 04 · ARTEFAK</p>
+      <h2 class="sec-title">Artefak yang Bekerja.</h2>
       <div class="divider"></div>
     </div>
-    <p class="drops-desc">Material andalan yang tampil menyamar sederhana.<br>Berbalut logo yang jadi bukti: lo adalah 'orang gila' yang sadar penuh.</p>
+    <p class="drops-desc">Konstruksi fungsional tanpa gimik berlebihan.<br>Tanda lo memilih membangun, bukan sekadar bereaksi.</p>
   </div>
   <div class="carousel-wrap reveal-scale">
     <div class="carousel-track" id="productCarousel"></div>
@@ -182,15 +183,13 @@
 </div></div>
 </div>
 
-<!-- 06 · SOSMED (hanya di Home) -->
-<div class="acc">
-<button type="button" class="acc-head" aria-expanded="false" aria-controls="panel-signal">// SECTOR 06 · SIGNAL</button>
-<div class="acc-body" id="panel-signal"><div class="acc-inner">
+<!-- 06 · SOSMED (selalu tampil di Home, bukan panel) -->
+<div class="signal-always">
 <section id="signal">
-  <p class="eyebrow reveal">// SECTOR 06 · SIGNAL</p>
+  <p class="eyebrow reveal">// SECTOR 05 · SIGNAL</p>
   <h2 class="sec-title reveal">Kirim Sinyal ke Markas.</h2>
   <div class="divider reveal"></div>
-  <p class="c-intro reveal">Tulis aja, gak usah rapi, gak perlu kesimpulan.<br>Begitu lo nulis, lo udah ngelepasin 20% beban masalah di pundak lo.</p>
+  <p class="c-intro reveal">Drop draft, anomali, atau proyek yang lagi lo rakit.<br>Fokus ke eksekusi—bukan cari validasi.</p>
 
   <div class="c-links reveal">
     <a href="https://instagram.com/caprux.id" class="c-link" target="_blank" rel="noopener"><span class="c-icon">↗</span> Instagram</a>
@@ -209,14 +208,12 @@
     <div class="vc-note" id="visitorNote">Menunggu transmisi...</div>
   </div>
 </section>
-</div></div>
 </div>
 
 <script>
 (function () {
   var panels = document.querySelectorAll('.acc');
 
-  // Buka satu panel, tutup yang lain. target = null berarti tutup semua.
   function show(target, scroll) {
     panels.forEach(function (p) {
       var open = p === target;
@@ -225,7 +222,7 @@
     });
     if (!target) return;
     setTimeout(function () {
-      window.dispatchEvent(new Event('resize')); // carousel hitung ulang ukuran
+      window.dispatchEvent(new Event('resize'));
       if (scroll) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }, 450);
   }
@@ -237,11 +234,15 @@
     });
   });
 
-  // Link menu seperti #produk ikut membuka panelnya
   function openFromHash(hash) {
     var el = hash.length > 1 && document.getElementById(hash.slice(1));
-    var panel = el && el.closest('.acc');
-    if (panel) show(panel, true);
+    if (!el) return;
+    var panel = el.closest('.acc');
+    if (panel) {
+      show(panel, true);
+    } else {
+      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
   }
   document.addEventListener('click', function (e) {
     var a = e.target.closest('a[href*="#"]');
